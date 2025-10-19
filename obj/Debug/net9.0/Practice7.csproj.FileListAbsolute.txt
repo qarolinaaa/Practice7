@@ -1,0 +1,14 @@
+C:\Users\Karolina\Practice7\bin\Debug\net9.0\Practice7.exe
+C:\Users\Karolina\Practice7\bin\Debug\net9.0\Practice7.deps.json
+C:\Users\Karolina\Practice7\bin\Debug\net9.0\Practice7.runtimeconfig.json
+C:\Users\Karolina\Practice7\bin\Debug\net9.0\Practice7.dll
+C:\Users\Karolina\Practice7\bin\Debug\net9.0\Practice7.pdb
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.AssemblyInfoInputs.cache
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.AssemblyInfo.cs
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.dll
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\refint\Practice7.dll
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.pdb
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\Practice7.genruntimeconfig.cache
+C:\Users\Karolina\Practice7\obj\Debug\net9.0\ref\Practice7.dll
